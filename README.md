@@ -7,7 +7,9 @@
 
 I wanted a digital shoe shelf where I could turn a shoe around, read the little badge on its side and look under the laces. A sneaker makes a surprisingly good test subject. The same view can contain thin cords, shiny eyelets, tiny letters and fabric with almost no contrast.
 
-**Try it without a GPU.** [Download the project](https://github.com/blue44u/shoebox/archive/refs/heads/main.zip), unzip it and open [`demo/index.html`](demo/index.html) in a browser. Drag to rotate, press Space to play and use the arrow keys to inspect one frame at a time. The four recorded orbits work offline. Each follows 120 viewpoints captured from the V20 research viewer.
+**Try it without a GPU.** [Download the project](https://github.com/blue44u/shoebox/archive/refs/heads/main.zip), unzip it and open [`demo/index.html`](demo/index.html) in a browser. Drag to rotate, press Space to play and use the arrow keys to inspect one frame at a time. The four V21.1 orbits are pre-rendered and work offline. Each shows one shoe from 120 viewpoints.
+
+V21.1 uses depth to align neighboring frames and reduce flicker as the shoe turns. The blue sneaker and the polka-dot shoe also use hand-selected patches from the original photos. Look closely at the heel of the polka-dot shoe and you may still see the lettering double at an angle.
 
 ## Build a shelf
 

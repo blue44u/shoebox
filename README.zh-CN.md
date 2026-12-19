@@ -8,7 +8,9 @@
 
 ## 先转一转
 
-[下载项目 ZIP](https://github.com/blue44u/shoebox/archive/refs/heads/main.zip)，解压后用浏览器打开 [`demo/index.html`](demo/index.html)。可以拖动旋转、放大检查细节、按空格播放或用方向键逐帧看。演示来自 V20 研究查看器，每款记录 120 个机位，离线即可体验四款鞋，无需显卡和 Python。
+[下载项目 ZIP](https://github.com/blue44u/shoebox/archive/refs/heads/main.zip)，解压后用浏览器打开 [`demo/index.html`](demo/index.html)。可以拖动旋转、放大检查细节、按空格播放或用方向键逐帧看。四款鞋的环视画面由 V21.1 预先渲染，每款 120 个机位。离线即可体验，无需显卡和 Python。
+
+V21.1 利用深度信息对齐相邻帧，减少旋转时的纹理闪烁。深蓝鞋和波点鞋的部分细节还用到了从原始照片中手工选取的贴图。转到斜后方时，波点鞋后跟的字样仍偶有重影。
 
 ## 用自己的照片重建
 
